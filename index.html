@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EmbedCore Labs | Electronics & Embedded Systems Team</title>
+  <meta name="description"
+    content="Custom PCB design, embedded firmware, IoT prototyping, and university engineering project support." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <span class="logo-bracket">[</span>EmbedCore<span class="logo-accent">Labs</span><span
+          class="logo-bracket">]</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false"
+        aria-controls="navLinks">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Tech Stack</a>
+        <a href="#team">Team</a>
+        <a href="#contact" class="btn btn-sm">Request Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">Electronics & Embedded Systems Engineering</span>
+          <h1>From Schematic & Firmware to Working Hardware.</h1>
+          <p>
+            We are a team of electronics and embedded systems engineers delivering custom PCB design, microcontroller
+            firmware, IoT prototypes, and university engineering project support.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Our Projects</a>
+            <a href="#contact" class="btn btn-outline">Discuss Your Project</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>PCB & Hardware</strong>
+              <span>KiCad / Altium / Multi-Layer</span>
+            </div>
+            <div>
+              <strong>Firmware & IoT</strong>
+              <span>STM32 / ESP32 / FreeRTOS</span>
+            </div>
+            <div>
+              <strong>Academic Support</strong>
+              <span>Prototypes / MATLAB / Proteus</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">system_capabilities.c</span>
+          </div>
+          <pre class="terminal-body"><code>typedef struct {
+  const char* mcu[5];
+  const char* protocols[5];
+  const char* ecad[3];
+  bool hardware_testing;
+  bool documentation_included;
+} TeamCapabilities_t;
+
+TeamCapabilities_t our_team = {
+  .mcu       = {"STM32", "ESP32", "AVR", "PIC", "RPi"},
+  .protocols = {"I2C", "SPI", "UART", "CAN", "MQTT"},
+  .ecad      = {"Altium", "KiCad", "EasyEDA"},
+  .hardware_testing       = true,
+  .documentation_included = true
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Completed Projects</h2>
+          <p>Representative hardware builds, PCB layouts, and academic simulations delivered by our team.</p>
+        </div>
+
+        <div class="filter-bar" id="filterBar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" type="button" aria-pressed="true" aria-controls="projectsGrid"
+            data-filter="all">All Projects</button>
+          <button class="filter-btn" type="button" aria-pressed="false" aria-controls="projectsGrid"
+            data-filter="embedded">Embedded & IoT</button>
+          <button class="filter-btn" type="button" aria-pressed="false" aria-controls="projectsGrid"
+            data-filter="pcb">PCB Design</button>
+          <button class="filter-btn" type="button" aria-pressed="false" aria-controls="projectsGrid"
+            data-filter="academic">Academic & Simulation</button>
+        </div>
+
+        <p class="project-count" id="projectCount" role="status" aria-live="polite"></p>
+        <noscript>
+          <p class="project-count">Enable JavaScript to view and filter our projects.</p>
+        </noscript>
+        <!-- Projects are automatically injected here from script.js -->
+        <div class="cards-grid three-col" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What We Offer</h2>
+          <p>Tailored engineering delivery for commercial clients, startups, and university students.</p>
+        </div>
+
+        <div class="cards-grid two-col">
+          <div class="card">
+            <div class="card-tag">Freelance & Commercial R&D</div>
+            <h3>Product Prototyping & Custom Hardware</h3>
+            <p>End-to-end embedded development from initial component selection to production-ready fabrication files
+              and tested firmware.</p>
+            <ul class="check-list">
+              <li>Schematic capture, 2–6 layer PCB layout, BOM & Gerber generation</li>
+              <li>Bare-metal C/C++ and RTOS firmware development</li>
+              <li>BLE, Wi-Fi, LoRa, GSM, and industrial RS485/CAN integration</li>
+              <li>Power electronics, battery management, and sensor interfacing</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="card-tag accent-alt">University & Academic Projects</div>
+            <h3>Capstone Projects, Simulations & Assignments</h3>
+            <p>Structured technical implementation, simulation modeling, and clear documentation so you understand every
+              part of your system.</p>
+            <ul class="check-list">
+              <li>Final-year & semester embedded hardware prototypes</li>
+              <li>Circuit & control simulations (Proteus, LTSpice, MATLAB/Simulink)</li>
+              <li>Well-commented source code, block diagrams, and circuit schematics</li>
+              <li>Debugging support, walkthroughs, and technical report figures</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities / Tech Stack -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Technical Capabilities</h2>
+          <p>Platforms, design suites, and tools our team works with regularly.</p>
+        </div>
+
+        <div class="cards-grid four-col">
+          <div class="skill-box">
+            <h3>MCUs & Platforms</h3>
+            <div class="pill-group">
+              <span>STM32 (ARM Cortex)</span>
+              <span>ESP32 / ESP8266</span>
+              <span>Arduino / ATmega</span>
+              <span>Microchip PIC</span>
+              <span>nRF52</span>
+              <span>Raspberry Pi</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3>PCB & Hardware</h3>
+            <div class="pill-group">
+              <span>Altium Designer</span>
+              <span>KiCad</span>
+              <span>EasyEDA</span>
+              <span>Analog & Power</span>
+              <span>SMD Soldering</span>
+              <span>Logic Analysis</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3>Firmware & Bus</h3>
+            <div class="pill-group">
+              <span>Embedded C / C++</span>
+              <span>Python / MicroPython</span>
+              <span>FreeRTOS</span>
+              <span>UART / SPI / I2C</span>
+              <span>CAN / Modbus</span>
+              <span>MQTT / HTTP / BLE</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3>Simulation & CAD</h3>
+            <div class="pill-group">
+              <span>MATLAB & Simulink</span>
+              <span>Proteus ISIS</span>
+              <span>LTSpice / Multisim</span>
+              <span>Verilog / VHDL</span>
+              <span>Node-RED / Blynk</span>
+              <span>3D Enclosures</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Meet the Engineering Team</h2>
+          <p>Specialists collaborating across circuit design, firmware architecture, and system simulation.</p>
+        </div>
+
+        <div class="cards-grid three-col">
+          <div class="card team-card">
+            <div class="avatar">HW</div>
+            <h3>Member Name 1</h3>
+            <span class="role">Hardware & PCB Lead</span>
+            <p>Specializes in mixed-signal schematic design, multi-layer PCB routing, power regulation, and DFM checks.
+            </p>
+          </div>
+
+          <div class="card team-card">
+            <div class="avatar">FW</div>
+            <h3>Member Name 2</h3>
+            <span class="role">Embedded Firmware Engineer</span>
+            <p>Focuses on STM32/ESP32 firmware, RTOS task scheduling, low-power sleep optimization, and IoT
+              connectivity.</p>
+          </div>
+
+          <div class="card team-card">
+            <div class="avatar">CS</div>
+            <h3>Member Name 3</h3>
+            <span class="role">Control & Simulation Engineer</span>
+            <p>Handles MATLAB/Simulink modeling, Proteus circuit verification, DSP/FPGA logic, and technical
+              documentation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Start a Project With Us</h2>
+          <p>Send us your project specifications, assignment brief, or block diagram. We typically respond within 24
+            hours with feasibility feedback and an estimated timeline.</p>
+
+          <div class="contact-methods">
+            <div class="method-item">
+              <strong>Direct Email</strong>
+              <a href="mailto:yourteam@example.com">yourteam@example.com</a>
+            </div>
+            <div class="method-item">
+              <strong>WhatsApp / Quick Chat</strong>
+              <!-- Replace 94770000000 with your country code + phone number (no + or spaces) -->
+              <a href="https://wa.me/94770000000?text=Hi%2C%20I%20would%20like%20to%20discuss%20an%20electronics%2Fembedded%20project."
+                target="_blank" rel="noopener">
+                Chat on WhatsApp →
+              </a>
+            </div>
+            <div class="method-item">
+              <strong>GitHub Organization</strong>
+              <a href="https://github.com/" target="_blank" rel="noopener">github.com/your-org-name</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Free static form powered by Web3Forms (instructions below) -->
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <!-- Replace YOUR_WEB3FORMS_ACCESS_KEY after getting a free key at web3forms.com -->
+          <input type="hidden" name="access_key" value="47d12f16-811f-41b3-be88-81a2fb891a11" />
+
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Alex Silva" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email or WhatsApp Number</label>
+            <input type="text" id="email" name="contact_info" placeholder="alex@example.com / +94..." required />
+          </div>
+
+          <div class="form-group">
+            <label for="type">Project Category</label>
+            <select id="type" name="project_type">
+              <option value="Freelance / Commercial Prototype">Freelance / Commercial Prototype</option>
+              <option value="Custom PCB Design">Custom PCB Design</option>
+              <option value="University / Final-Year Project">University / Final-Year Project</option>
+              <option value="Simulation / Assignment Support">Simulation / Assignment Support</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project Details & Deadline</label>
+            <textarea id="message" name="message" rows="4"
+              placeholder="Briefly describe your target MCU/platform, sensors, requirements, and deadline..."
+              required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary full-width">Send Project Inquiry</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <span>© <span id="year"></span> EmbedCore Labs. Electronics & Embedded Systems Portfolio.</span>
+      <a href="#">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
