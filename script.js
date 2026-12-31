@@ -9,7 +9,7 @@ const projectsData = [
     category: "embedded",
     specs: "ESP32-S3 • ESP-IDF • 2-Layer PCB",
     description: "Designed an 2-layer energy monitoring PCB with real-time RMS voltage/current logging into a database in the backend and visualization through a mobile applicaiton.",
-    tags: ["Altium", "ESP32", "FireBase", "Power Electronics"],
+    tags: ["Altium Designer", "ESP32", "FireBase", "Power Electronics"],
     images: [
       { src: "assets/proj-smart-energy-meter/Top-view.jpeg", caption: "PoC device containing ESP32-S3 and Energy Meter" },
       { src: "assets/proj-smart-energy-meter/Perspective-view.jpeg", caption: "Perspective view" },
@@ -24,9 +24,7 @@ const projectsData = [
     description: "Developed a 3-cell Li-ion BMS with EKF-based SoC/SoH estimation, passive cell balancing, and a live web dashboard for status, temperature, and fault monitoring.",
     tags: ["ESP32", "EKF", "FreeRTOS", "Power Electronics", "MATLAB / Simulink"],
     images: [
-      { src: "assets/image1.jpg", caption: "Assembled 2-Layer PCB" },
-      { src: "assets/image2.jpg", caption: "Altium 3D Render" },
-      { src: "assets/image3.jpg", caption: "Mobile App Dashboard" }
+      { src: "assets/image1.jpg", caption: "Assembled 2-Layer PCB" }
     ],
     link: ""
   },
@@ -43,42 +41,38 @@ const projectsData = [
     ],
     link: ""
   },
-  { // Edit this 
-    title: "Sample project",
+  {
+    title: "VBT Hardware PoC & IoT Platform",
     category: "embedded",
-    specs: "STM32L0 • SX1276 LoRa • 18 µA Deep Sleep",
-    description: "Battery-powered agricultural telemetry node reading RS485 soil probes and transmitting packets over 4 km to a gateway with multi-year battery life.",
-    tags: ["LoRaWAN", "Low Power", "RS485 Modbus", "Altium"],
+    specs: "ESP32-S3 • 9-axis IMU • BLE",
+    description: "An end-to-end connected fitness solution combining a compact, wireless velocity-based training (VBT) sensor with an intuitive companion mobile app.",
+    tags: ["ESP32", "Low Power", "3D Modeling", "Altium Designer"],
     images: [
-      { src: "assets/meter-pcb.jpg", caption: "Assembled 2-Layer PCB" },
-      { src: "assets/meter-3d.jpg", caption: "Altium 3D Render" },
-      { src: "assets/meter-app.jpg", caption: "Mobile App Dashboard" }
+      { src: "assets/proj-vbt-device/PoC-Hardware-Design.png", caption: "PoC Hardware design." }
     ],
     link: ""
   },
-  { // Edit this 
-    title: "Sample Project",
+  {
+    title: "Buck-Boost DC-DC Converter with SEPIC configuration",
     category: "pcb",
-    specs: "STM32G0 • TJA1051 CAN • 2-Layer Automotive PCB",
-    description: "Compact dashboard module that decodes BMS CAN frames (state-of-charge, cell temperatures, pack current) onto an industrial OLED interface.",
-    tags: ["CAN Bus", "Altium Designer", "STM32", "Automotive"],
+    specs: "TL494 • PWM Feedback Control • 2-Layer Power PCB",
+    description: "Designed and simulated a non-inverting SEPIC buck-boost DC-DC converter on a 2-layer Altium PCB using TL494 PWM feedback control, validated across buck (13V to 9V) and boost (9V to 12V) modes.",
+    tags: ["LTSpice", "Altium Designer", "Power Electronics"],
     images: [
-      { src: "assets/meter-pcb.jpg", caption: "Assembled 2-Layer PCB" },
-      { src: "assets/meter-3d.jpg", caption: "Altium 3D Render" },
-      { src: "assets/meter-app.jpg", caption: "Mobile App Dashboard" }
+      { src: "assets/proj-sepic-pcb/SEPIC-converter-top-view.png", caption: "Top View of the PCB" },
+      { src: "assets/proj-sepic-pcb/buck-mode.png", caption: "Buck operation, 13V in 9V out" },
+      { src: "assets/proj-sepic-pcb/boost-mode.png", caption: "Boost operation, 9V in 12V out" }
     ],
     link: ""
   },
-  { // Edit this 
-    title: "Sample Project",
-    category: "academic",
-    specs: "Verilog HDL • ModelSim • Xilinx Artix-7",
-    description: "Implemented synchronous finite-state machines in Verilog with full testbench timing waveforms, synthesis constraints, and lab report schematics.",
-    tags: ["Verilog", "FPGA", "ModelSim", "Digital Design"],
+  {
+    title: "Smart Home Automation Unit PCB with 4 Channels",
+    category: "pcb",
+    specs: "ESP32 • 4-layer Impedence controlled PCB • SSR",
+    description: "Designed a 4-channel Wi-Fi smart home automation PCB powered by an ESP32, featuring two relay channels for high-power AC loads and two triac channels for dimmable and solid-state switching with remote scheduling.",
+    tags: ["Altium Designer", "Impedence matching"],
     images: [
-      { src: "assets/meter-pcb.jpg", caption: "Assembled 2-Layer PCB" },
-      { src: "assets/meter-3d.jpg", caption: "Altium 3D Render" },
-      { src: "assets/meter-app.jpg", caption: "Mobile App Dashboard" }
+      { src: "assets/proj-home-automation/top-view.png", caption: "Top view" }
     ],
     link: ""
   }
